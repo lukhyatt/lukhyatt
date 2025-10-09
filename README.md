@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I am a Computer Science student at UNC
+Computer Science student at UNC Chapel Hill
